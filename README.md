@@ -91,6 +91,8 @@ data/       sqlite db (gitignored)
 logs/       logs (gitignored)
 ```
 
+I used GPT to develop certain parts—just because I couldn't be bothered to do it myself.
+
 ## License
 
 MIT
